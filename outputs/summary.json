@@ -1,0 +1,36 @@
+{
+  "total_invoices": 250,
+  "total_ledger_entries": 253,
+  "total_bank_entries": 235,
+  "n_matched": 217,
+  "match_rate_pct": 86.8,
+  "matcher_precision_pct": 88.4,
+  "matcher_recall_pct": 88.8,
+  "matcher_f1_pct": 88.6,
+  "n_exceptions_raw": 83,
+  "n_exceptions_canonical": 66,
+  "classifier_accuracy_pct": 72.7,
+  "match_type_breakdown": {
+    "EXACT": 95,
+    "FUZZY_CLOSE_AMOUNT": 83,
+    "FUZZY_PARTIAL": 39
+  },
+  "exception_predicted_breakdown": {
+    "DUPLICATE_ENTRY": 16,
+    "UNBOOKED_IN_LEDGER": 13,
+    "FX_ROUNDING_DIFF": 9,
+    "CLEAN_MATCH": 9,
+    "IN_TRANSIT_NO_BANK": 8,
+    "TIMING_DIFFERENCE": 7,
+    "PARTIAL_PAYMENT": 4
+  },
+  "exception_true_breakdown": {
+    "DUPLICATE_ENTRY": 16,
+    "UNBOOKED_IN_LEDGER": 13,
+    "FX_ROUNDING_DIFF": 9,
+    "CLEAN_MATCH": 9,
+    "IN_TRANSIT_NO_BANK": 7,
+    "TIMING_DIFFERENCE": 6,
+    "PARTIAL_PAYMENT": 6
+  }
+}

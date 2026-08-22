@@ -1,0 +1,251 @@
+invoice_id,txn_key,vendor,amount,invoice_date,description
+INV-00001,TXN0001,Flipkart Internet Pvt Ltd,32276.11,2026-06-18,Invoice for services - Flipkart Internet Pvt Ltd
+INV-00002,TXN0002,Infosys BPM,59686.63,2026-06-07,Invoice for services - Infosys BPM
+INV-00003,TXN0003,Flipkart Internet Pvt Ltd,186463.6,2026-07-05,Invoice for services - Flipkart Internet Pvt Ltd
+INV-00004,TXN0004,Tata Consultancy Services,149670.67,2026-06-03,Invoice for services - Tata Consultancy Services
+INV-00005,TXN0005,Reliance Retail Ltd,27955.33,2026-06-15,Invoice for services - Reliance Retail Ltd
+INV-00006,TXN0006,Blue Dart Express,152494.59,2026-07-06,Invoice for services - Blue Dart Express
+INV-00007,TXN0007,Infosys BPM,180424.81,2026-07-15,Invoice for services - Infosys BPM
+INV-00008,TXN0008,Blue Dart Express,107782.36,2026-06-29,Invoice for services - Blue Dart Express
+INV-00009,TXN0009,Amazon Seller Services,73156.72,2026-06-01,Invoice for services - Amazon Seller Services
+INV-00010,TXN0010,IndiGo Airlines,202425.72,2026-07-15,Invoice for services - IndiGo Airlines
+INV-00011,TXN0011,Larsen & Toubro,88361.38,2026-06-10,Invoice for services - Larsen & Toubro
+INV-00012,TXN0012,Infosys BPM,239517.2,2026-06-22,Invoice for services - Infosys BPM
+INV-00013,TXN0013,Tata Consultancy Services,27722.73,2026-06-07,Invoice for services - Tata Consultancy Services
+INV-00014,TXN0014,HDFC Ergo Insurance,212636.12,2026-07-09,Invoice for services - HDFC Ergo Insurance
+INV-00015,TXN0015,Bharti Airtel Ltd,202746.43,2026-06-30,Invoice for services - Bharti Airtel Ltd
+INV-00016,TXN0016,Blue Dart Express,35582.41,2026-06-25,Invoice for services - Blue Dart Express
+INV-00017,TXN0017,Tata Consultancy Services,140249.95,2026-07-11,Invoice for services - Tata Consultancy Services
+INV-00018,TXN0018,Amazon Seller Services,221935.68,2026-06-24,Invoice for services - Amazon Seller Services
+INV-00019,TXN0019,Amazon Seller Services,52110.7,2026-06-05,Invoice for services - Amazon Seller Services
+INV-00020,TXN0020,Reliance Retail Ltd,167009.51,2026-06-19,Invoice for services - Reliance Retail Ltd
+INV-00021,TXN0021,Tata Consultancy Services,214552.84,2026-06-07,Invoice for services - Tata Consultancy Services
+INV-00022,TXN0022,Larsen & Toubro,73103.53,2026-07-11,Invoice for services - Larsen & Toubro
+INV-00023,TXN0023,Havells India,94383.88,2026-06-24,Invoice for services - Havells India
+INV-00024,TXN0024,HDFC Ergo Insurance,56329.22,2026-06-18,Invoice for services - HDFC Ergo Insurance
+INV-00025,TXN0025,Ola Fleet Tech,234480.37,2026-07-12,Invoice for services - Ola Fleet Tech
+INV-00026,TXN0026,Tata Consultancy Services,154237.1,2026-06-11,Invoice for services - Tata Consultancy Services
+INV-00027,TXN0027,Blue Dart Express,183636.07,2026-06-11,Invoice for services - Blue Dart Express
+INV-00028,TXN0028,Zomato Ltd,97966.58,2026-07-11,Invoice for services - Zomato Ltd
+INV-00029,TXN0029,Ola Fleet Tech,141452.69,2026-07-14,Invoice for services - Ola Fleet Tech
+INV-00030,TXN0030,HDFC Ergo Insurance,211498.72,2026-06-04,Invoice for services - HDFC Ergo Insurance
+INV-00031,TXN0031,Infosys BPM,206341.64,2026-06-21,Invoice for services - Infosys BPM
+INV-00032,TXN0032,Larsen & Toubro,70596.51,2026-06-14,Invoice for services - Larsen & Toubro
+INV-00033,TXN0033,Asian Paints Ltd,236012.88,2026-07-16,Invoice for services - Asian Paints Ltd
+INV-00034,TXN0034,HDFC Ergo Insurance,57093.5,2026-07-02,Invoice for services - HDFC Ergo Insurance
+INV-00035,TXN0035,Larsen & Toubro,221747.37,2026-07-12,Invoice for services - Larsen & Toubro
+INV-00036,TXN0036,Zomato Ltd,40003.54,2026-06-09,Invoice for services - Zomato Ltd
+INV-00037,TXN0037,Infosys BPM,187522.3,2026-07-05,Invoice for services - Infosys BPM
+INV-00038,TXN0038,Bharti Airtel Ltd,188018.38,2026-06-28,Invoice for services - Bharti Airtel Ltd
+INV-00039,TXN0039,Asian Paints Ltd,147965.57,2026-06-24,Invoice for services - Asian Paints Ltd
+INV-00040,TXN0040,Infosys BPM,249344.82,2026-06-09,Invoice for services - Infosys BPM
+INV-00041,TXN0041,Blue Dart Express,125911.38,2026-06-04,Invoice for services - Blue Dart Express
+INV-00042,TXN0042,Havells India,31864.04,2026-07-11,Invoice for services - Havells India
+INV-00043,TXN0043,Adani Logistics,199059.44,2026-06-28,Invoice for services - Adani Logistics
+INV-00044,TXN0044,Amazon Seller Services,20564.29,2026-06-25,Invoice for services - Amazon Seller Services
+INV-00045,TXN0045,Amazon Seller Services,249049.74,2026-07-04,Invoice for services - Amazon Seller Services
+INV-00046,TXN0046,Bharti Airtel Ltd,242914.2,2026-06-01,Invoice for services - Bharti Airtel Ltd
+INV-00047,TXN0047,Flipkart Internet Pvt Ltd,181576.85,2026-07-14,Invoice for services - Flipkart Internet Pvt Ltd
+INV-00048,TXN0048,Asian Paints Ltd,136557.73,2026-06-18,Invoice for services - Asian Paints Ltd
+INV-00049,TXN0049,IndiGo Airlines,162035.64,2026-06-08,Invoice for services - IndiGo Airlines
+INV-00050,TXN0050,Bharti Airtel Ltd,111517.49,2026-06-30,Invoice for services - Bharti Airtel Ltd
+INV-00051,TXN0051,Reliance Retail Ltd,238684.9,2026-06-17,Invoice for services - Reliance Retail Ltd
+INV-00052,TXN0052,Blue Dart Express,191680.74,2026-07-03,Invoice for services - Blue Dart Express
+INV-00053,TXN0053,Asian Paints Ltd,31070.65,2026-07-11,Invoice for services - Asian Paints Ltd
+INV-00054,TXN0054,Bharti Airtel Ltd,211208.99,2026-07-03,Invoice for services - Bharti Airtel Ltd
+INV-00055,TXN0055,Amazon Seller Services,53733.22,2026-06-24,Invoice for services - Amazon Seller Services
+INV-00056,TXN0056,IndiGo Airlines,44579.51,2026-07-04,Invoice for services - IndiGo Airlines
+INV-00057,TXN0057,Asian Paints Ltd,5140.11,2026-06-21,Invoice for services - Asian Paints Ltd
+INV-00058,TXN0058,Zomato Ltd,9771.8,2026-06-24,Invoice for services - Zomato Ltd
+INV-00059,TXN0059,Asian Paints Ltd,246403.74,2026-06-20,Invoice for services - Asian Paints Ltd
+INV-00060,TXN0060,Infosys BPM,19191.67,2026-07-07,Invoice for services - Infosys BPM
+INV-00061,TXN0061,Tata Consultancy Services,25985.1,2026-07-02,Invoice for services - Tata Consultancy Services
+INV-00062,TXN0062,Havells India,21957.07,2026-07-05,Invoice for services - Havells India
+INV-00063,TXN0063,IndiGo Airlines,35811.33,2026-07-13,Invoice for services - IndiGo Airlines
+INV-00064,TXN0064,Zomato Ltd,236977.93,2026-06-11,Invoice for services - Zomato Ltd
+INV-00065,TXN0065,Bharti Airtel Ltd,134280.08,2026-07-09,Invoice for services - Bharti Airtel Ltd
+INV-00066,TXN0066,Larsen & Toubro,241268.91,2026-07-05,Invoice for services - Larsen & Toubro
+INV-00067,TXN0067,IndiGo Airlines,183833.11,2026-06-13,Invoice for services - IndiGo Airlines
+INV-00068,TXN0068,Ola Fleet Tech,81370.49,2026-07-13,Invoice for services - Ola Fleet Tech
+INV-00069,TXN0069,Flipkart Internet Pvt Ltd,96488.02,2026-07-04,Invoice for services - Flipkart Internet Pvt Ltd
+INV-00070,TXN0070,Zomato Ltd,34646.03,2026-06-15,Invoice for services - Zomato Ltd
+INV-00071,TXN0071,Tata Consultancy Services,87830.96,2026-07-08,Invoice for services - Tata Consultancy Services
+INV-00072,TXN0072,Blue Dart Express,61378.11,2026-06-15,Invoice for services - Blue Dart Express
+INV-00073,TXN0073,Reliance Retail Ltd,22393.31,2026-07-11,Invoice for services - Reliance Retail Ltd
+INV-00074,TXN0074,Reliance Retail Ltd,61090.74,2026-06-03,Invoice for services - Reliance Retail Ltd
+INV-00075,TXN0075,Havells India,85954.98,2026-07-03,Invoice for services - Havells India
+INV-00076,TXN0076,Infosys BPM,73226.93,2026-07-02,Invoice for services - Infosys BPM
+INV-00077,TXN0077,Infosys BPM,137112.31,2026-07-07,Invoice for services - Infosys BPM
+INV-00078,TXN0078,Amazon Seller Services,120804.4,2026-07-01,Invoice for services - Amazon Seller Services
+INV-00079,TXN0079,IndiGo Airlines,104729.69,2026-06-07,Invoice for services - IndiGo Airlines
+INV-00080,TXN0080,Tata Consultancy Services,166450.77,2026-06-23,Invoice for services - Tata Consultancy Services
+INV-00081,TXN0081,Larsen & Toubro,105720.06,2026-06-04,Invoice for services - Larsen & Toubro
+INV-00082,TXN0082,Flipkart Internet Pvt Ltd,165096.59,2026-07-12,Invoice for services - Flipkart Internet Pvt Ltd
+INV-00083,TXN0083,Tata Consultancy Services,19850.11,2026-06-22,Invoice for services - Tata Consultancy Services
+INV-00084,TXN0084,IndiGo Airlines,216109.77,2026-06-16,Invoice for services - IndiGo Airlines
+INV-00085,TXN0085,Infosys BPM,51601.18,2026-06-29,Invoice for services - Infosys BPM
+INV-00086,TXN0086,Adani Logistics,108361.0,2026-06-18,Invoice for services - Adani Logistics
+INV-00087,TXN0087,Zomato Ltd,66202.58,2026-06-05,Invoice for services - Zomato Ltd
+INV-00088,TXN0088,Zomato Ltd,202965.45,2026-07-06,Invoice for services - Zomato Ltd
+INV-00089,TXN0089,Tata Consultancy Services,17394.14,2026-07-05,Invoice for services - Tata Consultancy Services
+INV-00090,TXN0090,Havells India,8615.67,2026-06-06,Invoice for services - Havells India
+INV-00091,TXN0091,Asian Paints Ltd,189623.55,2026-06-16,Invoice for services - Asian Paints Ltd
+INV-00092,TXN0092,Adani Logistics,104571.44,2026-07-01,Invoice for services - Adani Logistics
+INV-00093,TXN0093,Infosys BPM,216839.35,2026-06-04,Invoice for services - Infosys BPM
+INV-00094,TXN0094,Adani Logistics,97848.41,2026-06-25,Invoice for services - Adani Logistics
+INV-00095,TXN0095,Bharti Airtel Ltd,231996.93,2026-06-30,Invoice for services - Bharti Airtel Ltd
+INV-00096,TXN0096,Bharti Airtel Ltd,108636.83,2026-07-06,Invoice for services - Bharti Airtel Ltd
+INV-00097,TXN0097,Flipkart Internet Pvt Ltd,181010.03,2026-06-10,Invoice for services - Flipkart Internet Pvt Ltd
+INV-00098,TXN0098,Infosys BPM,77693.42,2026-06-04,Invoice for services - Infosys BPM
+INV-00099,TXN0099,Amazon Seller Services,185255.61,2026-06-04,Invoice for services - Amazon Seller Services
+INV-00100,TXN0100,Ola Fleet Tech,81833.18,2026-06-04,Invoice for services - Ola Fleet Tech
+INV-00101,TXN0101,Amazon Seller Services,121813.19,2026-07-04,Invoice for services - Amazon Seller Services
+INV-00102,TXN0102,Adani Logistics,18935.5,2026-07-03,Invoice for services - Adani Logistics
+INV-00103,TXN0103,Tata Consultancy Services,213578.92,2026-06-05,Invoice for services - Tata Consultancy Services
+INV-00104,TXN0104,Amazon Seller Services,21650.41,2026-06-16,Invoice for services - Amazon Seller Services
+INV-00105,TXN0105,Larsen & Toubro,34372.22,2026-07-07,Invoice for services - Larsen & Toubro
+INV-00106,TXN0106,Infosys BPM,146835.17,2026-06-03,Invoice for services - Infosys BPM
+INV-00107,TXN0107,Amazon Seller Services,25085.93,2026-07-13,Invoice for services - Amazon Seller Services
+INV-00108,TXN0108,Amazon Seller Services,143480.6,2026-06-21,Invoice for services - Amazon Seller Services
+INV-00109,TXN0109,Asian Paints Ltd,68887.6,2026-07-13,Invoice for services - Asian Paints Ltd
+INV-00110,TXN0110,Ola Fleet Tech,81975.05,2026-06-17,Invoice for services - Ola Fleet Tech
+INV-00111,TXN0111,Larsen & Toubro,37065.18,2026-07-12,Invoice for services - Larsen & Toubro
+INV-00112,TXN0112,Bharti Airtel Ltd,117020.02,2026-06-05,Invoice for services - Bharti Airtel Ltd
+INV-00113,TXN0113,Reliance Retail Ltd,117279.95,2026-07-07,Invoice for services - Reliance Retail Ltd
+INV-00114,TXN0114,Tata Consultancy Services,22948.88,2026-06-14,Invoice for services - Tata Consultancy Services
+INV-00115,TXN0115,Blue Dart Express,69974.1,2026-06-23,Invoice for services - Blue Dart Express
+INV-00116,TXN0116,Asian Paints Ltd,21853.87,2026-06-16,Invoice for services - Asian Paints Ltd
+INV-00117,TXN0117,HDFC Ergo Insurance,74821.91,2026-06-29,Invoice for services - HDFC Ergo Insurance
+INV-00118,TXN0118,Havells India,138088.4,2026-06-20,Invoice for services - Havells India
+INV-00119,TXN0119,Amazon Seller Services,246044.06,2026-07-12,Invoice for services - Amazon Seller Services
+INV-00120,TXN0120,Blue Dart Express,6916.66,2026-07-06,Invoice for services - Blue Dart Express
+INV-00121,TXN0121,Bharti Airtel Ltd,233280.23,2026-06-07,Invoice for services - Bharti Airtel Ltd
+INV-00122,TXN0122,Asian Paints Ltd,37901.32,2026-06-08,Invoice for services - Asian Paints Ltd
+INV-00123,TXN0123,Asian Paints Ltd,31223.81,2026-07-06,Invoice for services - Asian Paints Ltd
+INV-00124,TXN0124,Adani Logistics,71725.31,2026-07-09,Invoice for services - Adani Logistics
+INV-00125,TXN0125,Infosys BPM,180814.99,2026-06-14,Invoice for services - Infosys BPM
+INV-00126,TXN0126,Flipkart Internet Pvt Ltd,160388.3,2026-06-17,Invoice for services - Flipkart Internet Pvt Ltd
+INV-00127,TXN0127,Blue Dart Express,124690.3,2026-06-04,Invoice for services - Blue Dart Express
+INV-00128,TXN0128,Tata Consultancy Services,160399.69,2026-06-18,Invoice for services - Tata Consultancy Services
+INV-00129,TXN0129,Reliance Retail Ltd,5868.69,2026-06-09,Invoice for services - Reliance Retail Ltd
+INV-00130,TXN0130,Flipkart Internet Pvt Ltd,245050.5,2026-06-11,Invoice for services - Flipkart Internet Pvt Ltd
+INV-00131,TXN0131,Ola Fleet Tech,113249.7,2026-07-16,Invoice for services - Ola Fleet Tech
+INV-00132,TXN0132,Larsen & Toubro,142422.18,2026-06-08,Invoice for services - Larsen & Toubro
+INV-00133,TXN0133,Tata Consultancy Services,236537.48,2026-07-15,Invoice for services - Tata Consultancy Services
+INV-00134,TXN0134,Asian Paints Ltd,41518.3,2026-06-03,Invoice for services - Asian Paints Ltd
+INV-00135,TXN0135,Havells India,95457.92,2026-07-06,Invoice for services - Havells India
+INV-00136,TXN0136,Adani Logistics,110297.74,2026-06-03,Invoice for services - Adani Logistics
+INV-00137,TXN0137,Bharti Airtel Ltd,94339.62,2026-06-03,Invoice for services - Bharti Airtel Ltd
+INV-00138,TXN0138,Asian Paints Ltd,92663.26,2026-07-14,Invoice for services - Asian Paints Ltd
+INV-00139,TXN0139,Infosys BPM,168398.69,2026-06-23,Invoice for services - Infosys BPM
+INV-00140,TXN0140,IndiGo Airlines,142171.46,2026-06-27,Invoice for services - IndiGo Airlines
+INV-00141,TXN0141,Amazon Seller Services,188622.01,2026-06-16,Invoice for services - Amazon Seller Services
+INV-00142,TXN0142,Havells India,44812.93,2026-06-12,Invoice for services - Havells India
+INV-00143,TXN0143,Asian Paints Ltd,106012.13,2026-06-12,Invoice for services - Asian Paints Ltd
+INV-00144,TXN0144,Ola Fleet Tech,231499.39,2026-06-27,Invoice for services - Ola Fleet Tech
+INV-00145,TXN0145,IndiGo Airlines,169127.25,2026-06-16,Invoice for services - IndiGo Airlines
+INV-00146,TXN0146,Bharti Airtel Ltd,44003.47,2026-07-15,Invoice for services - Bharti Airtel Ltd
+INV-00147,TXN0147,Tata Consultancy Services,98722.72,2026-06-03,Invoice for services - Tata Consultancy Services
+INV-00148,TXN0148,Havells India,120319.06,2026-06-13,Invoice for services - Havells India
+INV-00149,TXN0149,Havells India,230020.72,2026-06-23,Invoice for services - Havells India
+INV-00150,TXN0150,Bharti Airtel Ltd,206031.41,2026-06-15,Invoice for services - Bharti Airtel Ltd
+INV-00151,TXN0151,Infosys BPM,10797.79,2026-06-13,Invoice for services - Infosys BPM
+INV-00152,TXN0152,Larsen & Toubro,85424.18,2026-06-05,Invoice for services - Larsen & Toubro
+INV-00153,TXN0153,IndiGo Airlines,73385.62,2026-07-12,Invoice for services - IndiGo Airlines
+INV-00154,TXN0154,Blue Dart Express,102921.2,2026-07-05,Invoice for services - Blue Dart Express
+INV-00155,TXN0155,HDFC Ergo Insurance,235113.1,2026-06-08,Invoice for services - HDFC Ergo Insurance
+INV-00156,TXN0156,Asian Paints Ltd,242748.15,2026-06-12,Invoice for services - Asian Paints Ltd
+INV-00157,TXN0157,Amazon Seller Services,240820.91,2026-06-17,Invoice for services - Amazon Seller Services
+INV-00158,TXN0158,Reliance Retail Ltd,31558.62,2026-06-28,Invoice for services - Reliance Retail Ltd
+INV-00159,TXN0159,HDFC Ergo Insurance,183493.54,2026-06-21,Invoice for services - HDFC Ergo Insurance
+INV-00160,TXN0160,Larsen & Toubro,153521.17,2026-07-03,Invoice for services - Larsen & Toubro
+INV-00161,TXN0161,Tata Consultancy Services,99372.88,2026-07-07,Invoice for services - Tata Consultancy Services
+INV-00162,TXN0162,Infosys BPM,67407.01,2026-07-16,Invoice for services - Infosys BPM
+INV-00163,TXN0163,Larsen & Toubro,5414.36,2026-07-05,Invoice for services - Larsen & Toubro
+INV-00164,TXN0164,Flipkart Internet Pvt Ltd,181260.35,2026-07-13,Invoice for services - Flipkart Internet Pvt Ltd
+INV-00165,TXN0165,Infosys BPM,94234.26,2026-06-05,Invoice for services - Infosys BPM
+INV-00166,TXN0166,Flipkart Internet Pvt Ltd,230588.86,2026-07-10,Invoice for services - Flipkart Internet Pvt Ltd
+INV-00167,TXN0167,HDFC Ergo Insurance,167529.93,2026-06-08,Invoice for services - HDFC Ergo Insurance
+INV-00168,TXN0168,Ola Fleet Tech,225511.47,2026-07-03,Invoice for services - Ola Fleet Tech
+INV-00169,TXN0169,Bharti Airtel Ltd,168388.76,2026-06-21,Invoice for services - Bharti Airtel Ltd
+INV-00170,TXN0170,Larsen & Toubro,175816.06,2026-07-06,Invoice for services - Larsen & Toubro
+INV-00171,TXN0171,Adani Logistics,52000.82,2026-07-13,Invoice for services - Adani Logistics
+INV-00172,TXN0172,Larsen & Toubro,170942.9,2026-06-12,Invoice for services - Larsen & Toubro
+INV-00173,TXN0173,Amazon Seller Services,144430.79,2026-06-26,Invoice for services - Amazon Seller Services
+INV-00174,TXN0174,Blue Dart Express,209262.67,2026-06-20,Invoice for services - Blue Dart Express
+INV-00175,TXN0175,Bharti Airtel Ltd,56494.76,2026-07-08,Invoice for services - Bharti Airtel Ltd
+INV-00176,TXN0176,Amazon Seller Services,165402.88,2026-06-30,Invoice for services - Amazon Seller Services
+INV-00177,TXN0177,Zomato Ltd,113329.15,2026-06-14,Invoice for services - Zomato Ltd
+INV-00178,TXN0178,Blue Dart Express,120930.62,2026-06-11,Invoice for services - Blue Dart Express
+INV-00179,TXN0179,Flipkart Internet Pvt Ltd,25774.91,2026-07-03,Invoice for services - Flipkart Internet Pvt Ltd
+INV-00180,TXN0180,Flipkart Internet Pvt Ltd,160070.51,2026-06-22,Invoice for services - Flipkart Internet Pvt Ltd
+INV-00181,TXN0181,Tata Consultancy Services,205513.75,2026-06-16,Invoice for services - Tata Consultancy Services
+INV-00182,TXN0182,Flipkart Internet Pvt Ltd,81052.77,2026-06-13,Invoice for services - Flipkart Internet Pvt Ltd
+INV-00183,TXN0183,Adani Logistics,10984.22,2026-06-16,Invoice for services - Adani Logistics
+INV-00184,TXN0184,Zomato Ltd,154762.12,2026-06-05,Invoice for services - Zomato Ltd
+INV-00185,TXN0185,Zomato Ltd,106538.05,2026-07-11,Invoice for services - Zomato Ltd
+INV-00186,TXN0186,Amazon Seller Services,52636.63,2026-07-15,Invoice for services - Amazon Seller Services
+INV-00187,TXN0187,Larsen & Toubro,126122.41,2026-06-16,Invoice for services - Larsen & Toubro
+INV-00188,TXN0188,Adani Logistics,165734.21,2026-06-01,Invoice for services - Adani Logistics
+INV-00189,TXN0189,Asian Paints Ltd,188986.3,2026-06-07,Invoice for services - Asian Paints Ltd
+INV-00190,TXN0190,IndiGo Airlines,109160.82,2026-06-12,Invoice for services - IndiGo Airlines
+INV-00191,TXN0191,IndiGo Airlines,239701.68,2026-07-04,Invoice for services - IndiGo Airlines
+INV-00192,TXN0192,Zomato Ltd,17303.5,2026-06-16,Invoice for services - Zomato Ltd
+INV-00193,TXN0193,Asian Paints Ltd,212842.41,2026-06-30,Invoice for services - Asian Paints Ltd
+INV-00194,TXN0194,Adani Logistics,201347.07,2026-07-13,Invoice for services - Adani Logistics
+INV-00195,TXN0195,Blue Dart Express,247033.65,2026-07-09,Invoice for services - Blue Dart Express
+INV-00196,TXN0196,HDFC Ergo Insurance,237759.7,2026-06-29,Invoice for services - HDFC Ergo Insurance
+INV-00197,TXN0197,Amazon Seller Services,204676.59,2026-07-03,Invoice for services - Amazon Seller Services
+INV-00198,TXN0198,Larsen & Toubro,208489.45,2026-07-06,Invoice for services - Larsen & Toubro
+INV-00199,TXN0199,Zomato Ltd,224815.99,2026-07-01,Invoice for services - Zomato Ltd
+INV-00200,TXN0200,Zomato Ltd,68501.93,2026-06-16,Invoice for services - Zomato Ltd
+INV-00201,TXN0201,Havells India,161227.05,2026-07-04,Invoice for services - Havells India
+INV-00202,TXN0202,Zomato Ltd,158553.37,2026-06-18,Invoice for services - Zomato Ltd
+INV-00203,TXN0203,Zomato Ltd,23983.42,2026-06-19,Invoice for services - Zomato Ltd
+INV-00204,TXN0204,Infosys BPM,71570.2,2026-06-21,Invoice for services - Infosys BPM
+INV-00205,TXN0205,Asian Paints Ltd,137337.29,2026-06-09,Invoice for services - Asian Paints Ltd
+INV-00206,TXN0206,Adani Logistics,61659.06,2026-07-15,Invoice for services - Adani Logistics
+INV-00207,TXN0207,Adani Logistics,178072.69,2026-06-05,Invoice for services - Adani Logistics
+INV-00208,TXN0208,Larsen & Toubro,104861.85,2026-07-05,Invoice for services - Larsen & Toubro
+INV-00209,TXN0209,Zomato Ltd,106864.69,2026-06-14,Invoice for services - Zomato Ltd
+INV-00210,TXN0210,Havells India,107935.16,2026-07-08,Invoice for services - Havells India
+INV-00211,TXN0211,Ola Fleet Tech,9785.33,2026-07-07,Invoice for services - Ola Fleet Tech
+INV-00212,TXN0212,Larsen & Toubro,121860.03,2026-06-23,Invoice for services - Larsen & Toubro
+INV-00213,TXN0213,Bharti Airtel Ltd,189601.41,2026-06-27,Invoice for services - Bharti Airtel Ltd
+INV-00214,TXN0214,Blue Dart Express,188141.34,2026-07-05,Invoice for services - Blue Dart Express
+INV-00215,TXN0215,IndiGo Airlines,152796.88,2026-06-15,Invoice for services - IndiGo Airlines
+INV-00216,TXN0216,Zomato Ltd,58758.3,2026-06-28,Invoice for services - Zomato Ltd
+INV-00217,TXN0217,Zomato Ltd,12111.08,2026-06-22,Invoice for services - Zomato Ltd
+INV-00218,TXN0218,Flipkart Internet Pvt Ltd,171389.76,2026-06-26,Invoice for services - Flipkart Internet Pvt Ltd
+INV-00219,TXN0219,Ola Fleet Tech,45435.96,2026-06-30,Invoice for services - Ola Fleet Tech
+INV-00220,TXN0220,Asian Paints Ltd,36268.81,2026-07-10,Invoice for services - Asian Paints Ltd
+INV-00221,TXN0221,Blue Dart Express,11606.78,2026-06-26,Invoice for services - Blue Dart Express
+INV-00222,TXN0222,Amazon Seller Services,143276.04,2026-06-02,Invoice for services - Amazon Seller Services
+INV-00223,TXN0223,Tata Consultancy Services,162473.66,2026-06-09,Invoice for services - Tata Consultancy Services
+INV-00224,TXN0224,Havells India,118116.12,2026-06-04,Invoice for services - Havells India
+INV-00225,TXN0225,Bharti Airtel Ltd,97880.45,2026-06-14,Invoice for services - Bharti Airtel Ltd
+INV-00226,TXN0226,Zomato Ltd,85077.22,2026-06-25,Invoice for services - Zomato Ltd
+INV-00227,TXN0227,Bharti Airtel Ltd,189242.41,2026-06-27,Invoice for services - Bharti Airtel Ltd
+INV-00228,TXN0228,Bharti Airtel Ltd,209553.17,2026-07-01,Invoice for services - Bharti Airtel Ltd
+INV-00229,TXN0229,Reliance Retail Ltd,188510.94,2026-06-04,Invoice for services - Reliance Retail Ltd
+INV-00230,TXN0230,HDFC Ergo Insurance,59934.43,2026-06-05,Invoice for services - HDFC Ergo Insurance
+INV-00231,TXN0231,IndiGo Airlines,239534.97,2026-06-03,Invoice for services - IndiGo Airlines
+INV-00232,TXN0232,IndiGo Airlines,12602.35,2026-06-16,Invoice for services - IndiGo Airlines
+INV-00233,TXN0233,Infosys BPM,210611.07,2026-07-10,Invoice for services - Infosys BPM
+INV-00234,TXN0234,Adani Logistics,63443.51,2026-07-01,Invoice for services - Adani Logistics
+INV-00235,TXN0235,Flipkart Internet Pvt Ltd,33025.41,2026-06-14,Invoice for services - Flipkart Internet Pvt Ltd
+INV-00236,TXN0236,Zomato Ltd,176368.92,2026-06-24,Invoice for services - Zomato Ltd
+INV-00237,TXN0237,Adani Logistics,153443.71,2026-07-16,Invoice for services - Adani Logistics
+INV-00238,TXN0238,Tata Consultancy Services,195559.01,2026-06-11,Invoice for services - Tata Consultancy Services
+INV-00239,TXN0239,Bharti Airtel Ltd,31484.19,2026-06-02,Invoice for services - Bharti Airtel Ltd
+INV-00240,TXN0240,Asian Paints Ltd,81429.52,2026-07-14,Invoice for services - Asian Paints Ltd
+INV-00241,TXN0241,Asian Paints Ltd,239752.35,2026-06-26,Invoice for services - Asian Paints Ltd
+INV-00242,TXN0242,Ola Fleet Tech,53590.8,2026-07-08,Invoice for services - Ola Fleet Tech
+INV-00243,TXN0243,Ola Fleet Tech,208490.05,2026-06-16,Invoice for services - Ola Fleet Tech
+INV-00244,TXN0244,Tata Consultancy Services,175812.29,2026-06-20,Invoice for services - Tata Consultancy Services
+INV-00245,TXN0245,Havells India,172643.46,2026-06-08,Invoice for services - Havells India
+INV-00246,TXN0246,IndiGo Airlines,246041.87,2026-06-03,Invoice for services - IndiGo Airlines
+INV-00247,TXN0247,HDFC Ergo Insurance,135522.59,2026-07-13,Invoice for services - HDFC Ergo Insurance
+INV-00248,TXN0248,HDFC Ergo Insurance,21894.4,2026-07-12,Invoice for services - HDFC Ergo Insurance
+INV-00249,TXN0249,HDFC Ergo Insurance,8099.78,2026-06-27,Invoice for services - HDFC Ergo Insurance
+INV-00250,TXN0250,Havells India,125099.42,2026-06-28,Invoice for services - Havells India
